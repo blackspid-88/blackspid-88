@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @blackspid-88
-- 👀 I’m interested in web developing , video games and making them.
+- 👀 I’m interested in web developing , video games and so on...
 - 🌱 I’m currently learning web programming
 <!--
 - 💞️ I’m looking to collaborate on ...
